@@ -1,3 +1,4 @@
+
 # AWS VPC Networking Lab
 
 Completed a hands-on AWS networking lab to understand how Virtual Private Cloud networking works.
@@ -50,3 +51,7 @@ This lab is part of my hands-on journey towards becoming a Cloud Engineer.
 ### 4. Route Table Configuration
 
 ![Route Table](screenshots/04-route-table-details.webp)
+
+# aws-vpc-networking-lab
+Hands-on AWS VPC networking lab covering VPC, subnets, route tables and Internet Gateway configuration.
+
